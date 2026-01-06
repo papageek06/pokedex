@@ -1,0 +1,123 @@
+.pokemon-detail-container {
+    min-height: calc(100vh - 200px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background-color: #2a2a2a;
+    position: relative;
+}
+
+.back-button {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    background-color: #444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.back-button:hover {
+    background-color: #555;
+    transform: translateX(-2px);
+}
+
+.back-button:active {
+    transform: translateX(-2px) scale(0.98);
+}
+
+.pokemon-detail-card {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    max-width: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.pokemon-detail-name {
+    font-size: 2.5rem;
+    color: #aaa;
+    margin: 0 0 1.5rem 0;
+    font-weight: 300;
+    text-transform: capitalize;
+}
+
+.pokemon-detail-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    width: 100%;
+    height: 120px;
+}
+
+.pokemon-detail-image {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.pokemon-detail-types {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.pokemon-detail-type-badge {
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.pokemon-detail-stats {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    color: #aaa;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.moves-button {
+    background-color: #EE8130;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.moves-button:hover {
+    background-color: #d66f1f;
+}
+
+.moves-button:active {
+    transform: scale(0.98);
+}
+

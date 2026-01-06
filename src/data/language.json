@@ -1,0 +1,206 @@
+{
+    "normale": {
+      "backgroundColor": "#A8A77A",
+      "traductions": {
+        "ja": "ノーマル",
+        "ko": "노말",
+        "fr": "Normal",
+        "de": "Normal",
+        "es": "Normal",
+        "il": "Normal",
+        "en": "Normal"
+      }
+    },
+    "lutte": {
+      "backgroundColor": "#C22E28",
+      "traductions": {
+        "ja": "かくとう",
+        "ko": "격투",
+        "fr": "Combat",
+        "de": "Kampf",
+        "es": "Lucha",
+        "it": "Lotta",
+        "en": "Combat"
+      }
+    },
+    "voler" : {
+      "backgroundColor": "#A98FF3",
+      "traductions": {
+        "ja": "ひこう",
+        "ko": "비행",
+        "fr": "Vol",
+        "de": "Flug",
+        "es": "Volador",
+        "it": "Volante",
+        "en": "Voler"
+      }
+    },
+    "poison": {
+      "backgroundColor": "#A33EA1",
+      "traductions": {
+        "ja": "どく",
+        "ko": "독",
+        "fr": "Poison",
+        "de": "Cadeau",
+        "es": "Veneno",
+        "il": "Veleno",
+        "en": "Poison"
+      }
+    },
+    "sol": {
+      "backgroundColor": "#E2BF65",
+      "traductions": {
+        "ja": "じめん",
+        "ko": "땅",
+        "fr": "Sol",
+        "de": "Boden",
+        "es": "Tierra",
+        "il": "Terra",
+        "en": "Sol"
+      }
+    },
+    "rocher": {
+      "backgroundColor": "#B6A136",
+      "traductions": {
+        "ja": "いわ",
+        "ko": "바위",
+        "fr": "Roche",
+        "de": "Gestein",
+        "es": "Roca",
+        "il": "Roccia",
+        "en": "Rock"
+      }
+    },
+    "bogue": {
+      "backgroundColor": "#A6B91A",
+      "traductions": {
+        "ja": "むし",
+        "ko": "벌레",
+        "fr": "Insecte",
+        "de": "Käfer",
+        "es": "Bicho",
+        "il": "Coleottero",
+        "en": "Bug"
+      }
+    },
+    "fantôme": {
+      "backgroundColor": "#735797",
+      "traductions": {
+        "ja": "ゴースト",
+        "ko": "고스트",
+        "fr": "Spectre",
+        "de": "Esprit",
+        "es": "Fantasma",
+        "il": "Spettro",
+        "en": "Fantôme"
+      }
+    },
+    "acier": {
+      "backgroundColor": "#B7B7CE",
+      "traductions": {
+        "ja": "はがね",
+        "ko": "강철",
+        "fr": "Acier",
+        "de": "Stahl",
+        "es": "Acero",
+        "it": "Acciaio",
+        "en": "Acier"
+      }
+    },
+    "feu": {
+      "backgroundColor": "#EE8130",
+      "traductions": {
+        "ja": "ほのお",
+        "ko": "불꽃",
+        "fr": "Feu",
+        "de": "Feuer",
+        "es": "Feu",
+        "it": "Fuoco",
+        "en": "Feu"
+      }
+    },
+    "eau": {
+      "backgroundColor": "#6390F0",
+      "traductions": {
+        "ja": "みず",
+        "ko": "물",
+        "fr": "Eau",
+        "de": "Wasser",
+        "es": "Agua",
+        "il": "Acqua",
+        "en": "Eau"
+      }
+    },
+    "herbe": {
+      "backgroundColor": "#7AC74C",
+      "traductions": {
+        "ja": "くさ",
+        "ko": "풀",
+        "fr": "Plante",
+        "de": "Pflanze",
+        "es": "Planta",
+        "il": "Erba",
+        "en": "Herbe"
+      }
+    },
+    "électrique": {
+      "backgroundColor": "#F7D02C",
+      "traductions": {
+        "ja": "でんき",
+        "ko": "전기",
+        "fr": "Électrik",
+        "de": "Électrique",
+        "es": "Éléctrico",
+        "it": "Électro",
+        "en": "Électrique"
+      }
+    },
+    "médium" : {
+      "backgroundColor": "#F95587",
+      "traductions": {
+        "ja": "エスパー",
+        "ko": "에스퍼",
+        "fr": "Psy",
+        "de": "Psycho",
+        "es": "Psíquico",
+        "il": "Psico",
+        "en": "Psychique"
+      }
+    },
+    "glace": {
+      "backgroundColor": "#96D9D6",
+      "traductions": {
+        "ja": "こおり",
+        "ko": "얼음",
+        "fr": "Glace",
+        "de": "Eis",
+        "es": "Hielo",
+        "il": "Ghiaccio",
+        "en": "Glace"
+      }
+    },
+    "dragon" : {
+      "backgroundColor": "#6F35FC",
+      "traductions": {
+        "ja": "ドラゴン",
+        "ko": "드래곤",
+        "fr": "Dragon",
+        "de": "Drache",
+        "es": "Dragón",
+        "il": "Drago",
+        "en": "Dragon"
+      }
+    },
+    "fée": {
+      "backgroundColor": "#D685AD",
+      "traductions": {
+        "ja": "フェアリー",
+        "ko": "페어리",
+        "fr": "Fée",
+        "de": "Frais",
+        "es": "Hada",
+        "it": "Folletto",
+        "en": "Fée"
+      }
+    }
+  }

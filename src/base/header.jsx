@@ -1,20 +1,37 @@
+import './style.css'
+import { useLanguage } from '../context/LanguageContext'
+import { Link } from 'react-router-dom'
+
 export default function Header() {
+    const { language, setLanguage } = useLanguage()
+
+    const handleLanguageChange = (e) => {
+        setLanguage(e.target.value)
+    }
+
     return (
         <header>
-            <div>
-             <img src={logo} alt="Pokedex" />
-            <h1>Pokedex</h1>   
+            <div className='logo-container'>
+                <div className='logo'>
+                   <Link to="/"><img src="src/data/logo.svg" alt='logo Pokedex' /></Link>  
+                </div>
+                {/* <h1 className="header-title">PokedexID</h1> */}
             </div>
-            <div><select name="language" id="language">
-                <option value="en">English</option>
-                <option value="es">Spanish</option>
-                <option value="fr">French</option>
-                <option value="de">German</option>
-                <option value="it">Italian</option>
-                <option value="ja">Japanese</option>
-            </select>
+            <div className="language-selector">
+                <select 
+                    name="language" 
+                    id="language"
+                    value={language}
+                    onChange={handleLanguageChange}
+                >
+                    <option value="fr">fr</option>
+                    <option value="en">en</option>
+                    <option value="es">es</option>
+                    <option value="de">de</option>
+                    <option value="it">it</option>
+                    <option value="ja">ja</option>
+                </select>
             </div>
-            
         </header>
     )
 }
