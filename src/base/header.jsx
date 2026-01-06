@@ -12,10 +12,11 @@ export default function Header() {
     return (
         <header>
             <div className='logo-container'>
-                <div className='logo'>
-                   <Link to="/"><img src="src/data/logo.svg" alt='logo Pokedex' /></Link>  
-                </div>
-                {/* <h1 className="header-title">PokedexID</h1> */}
+                <Link to="/" className='logo-link'>
+                    <div className='logo'>
+                        <img src="src/data/logo.svg" alt='logo Pokedex' />
+                    </div>
+                </Link>
             </div>
             <div className="language-selector">
                 <select 

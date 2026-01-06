@@ -128,12 +128,22 @@ export default function PokemonDetail() {
                     <span>{pokemon.height / 10}m</span>
                     <span>{pokemon.weight / 10}kg</span>
                 </div>
-                <button 
-                    className="moves-button"
-                    onClick={() => navigate(`/pokemon/${id}/moves`)}
-                >
-                    {getMovesLabel()}
-                </button>
+                <div className="pokemon-detail-moves">
+                    <h3 className="pokemon-detail-moves-title">
+                        {getMovesLabel()}
+                    </h3>
+                    {pokemon.moves && pokemon.moves.length > 0 ? (
+                        <ul className="pokemon-detail-moves-list">
+                            {pokemon.moves.map((move, index) => (
+                                <li key={index} className="pokemon-detail-moves-item">
+                                    {move}
+                                </li>
+                            ))}
+                        </ul>
+                    ) : (
+                        <p className="no-moves">Aucune capacité disponible</p>
+                    )}
+                </div>
             </div>
         </div>
     )
