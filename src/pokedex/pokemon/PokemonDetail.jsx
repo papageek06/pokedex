@@ -1,9 +1,8 @@
-import React, { useState } from 'react'
+import React from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { useLanguage } from '../../context/LanguageContext'
 import LanguageData from '../../data/language.json'
 import Data from '../../data/poke.json'
-import MovesDialog from './MovesDialog'
 import './PokemonDetail.css'
 
 // Mapping des types anglais vers les clés françaises dans language.json
@@ -31,7 +30,6 @@ export default function PokemonDetail() {
     const { id } = useParams()
     const navigate = useNavigate()
     const { language } = useLanguage()
-    const [showMovesDialog, setShowMovesDialog] = useState(false)
 
     const pokemon = Data.find(p => p.id === parseInt(id))
 
@@ -132,17 +130,11 @@ export default function PokemonDetail() {
                 </div>
                 <button 
                     className="moves-button"
-                    onClick={() => setShowMovesDialog(true)}
+                    onClick={() => navigate(`/pokemon/${id}/moves`)}
                 >
                     {getMovesLabel()}
                 </button>
             </div>
-            {showMovesDialog && (
-                <MovesDialog 
-                    pokemon={pokemon}
-                    onClose={() => setShowMovesDialog(false)}
-                />
-            )}
         </div>
     )
 }

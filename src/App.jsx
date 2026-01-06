@@ -5,6 +5,7 @@ import Header from './base/header'
 import Footer from './base/footer'
 import Pokedex from './pokedex/pokedex'
 import PokemonDetail from './pokedex/pokemon/PokemonDetail'
+import PokemonMoves from './pokedex/pokemon/PokemonMoves'
 
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Pokedex />} />
           <Route path="/pokemon/:id" element={<PokemonDetail />} />
+          <Route path="/pokemon/:id/moves" element={<PokemonMoves />} />
         </Routes>
         <Footer />
       </Router>
